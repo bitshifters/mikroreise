@@ -2,3 +2,4 @@ build/
 \!Reise/
 *.pyc
 __pycache__/
+.vscode/
