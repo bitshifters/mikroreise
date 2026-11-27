@@ -1,0 +1,7 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+*.mod binary
+*.png binary
+*.bin binary
+*.exe binary
+*,ffa binary
